@@ -2,7 +2,7 @@
 
 ## Integrantes:
 - *Rojas Agustina*
-- *Gomez Fernandno*
+- *Gomez Fernanda*
 - *Lazarte Malena*
 - *Gutierrez Agustin*
 - *Figueroa Ignacio*
