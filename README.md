@@ -38,11 +38,13 @@ El desarrollo nativo ofrece beneficios críticos en cuatro áreas principales:
 
 - **Actualizaciones y Seguridad:** Los desarrolladores nativos tienen acceso inmediato a las nuevas herramientas y parches de seguridad apenas Google o Apple lanzan una actualización. Además, ofrecen un nivel de protección más alto al poder implementar protocolos de cifrado directamente sobre las funciones del sistema operativo.
 
-| <font color="sky blue">*Framework<br>Multiplataforma*</font>|<center><font color="sky blue">*Desarrollo Nativo*</font></center>|
+## <center>Ventajas del Framework Multiplataformas</center>
+| <font color="sky blue">*Ventajas*</font>|<center><font color="sky blue"></font></center>|
 | :--- | :--- | 
 | <font color="lige.blue">**Mayor rapidez<br>en el desarrollo** |<center> Trabaja en un solo codigo |
 | <font color="lige.blue">**Mantenimiento<br>Simplificado**|<center> La corrección de errores y las actualizaciones<br>son más eficientes y coherentes|
 | <font color="lige.blue">**Menor Costo**|<center>Se requiere un equipo<br>de desarrollo más pequeño|
+| <font color="lige.blue">**Rendimiente cercano<br>al nativo**|<center>Frameworks modernos logran<br>una experiencia de usuario (UI/UX)|
 
 ## <font color= "red"><center>**API REST**</font>
 Una API REST permite que la aplicación móvil se comunique con un servidor para enviar o recibir datos. Su función es: obtener información (ej: usuarios, productos), enviar datos (ej: formularios, registros), conectar la app con bases de datos o servicios externos. El sistema operativo desde el cual se consume la API es indistinto, ya que puede ser consumida por: Android, iOS, Web, ya que funciona mediante HTTP y datos en formato JSON, que son universales.
